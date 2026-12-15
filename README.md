@@ -918,3 +918,19 @@ docker exec -it -u ubuntu webcode openclaw onboard
 | [按需安装应用](docs/on-demand-apps.md) | 应用中心的工作方式与新增应用 |
 | [剪贴板桥接](docs/clipboard-bridge.md) | 容器与宿主机剪贴板同步 |
 | [代理隔离](docs/PROXY-ISOLATION.md) | 网络代理的隔离方案 |
+
+## WebCode ecosystem
+
+Three independent products for the AI era:
+
+- [**WebCode Bina**](https://bina.qhkly.com/) — The best programming language for the AI era. Make programs easier for AI to understand, write and modify, accelerating software iteration.
+- [**WebCode AI Studio**](https://ai-studio.qhkly.com/) — The best programming IDE for the AI era. Bina’s first IDE (integration in development), amplifying individual developers through multi-agent collaboration.
+- [**WebClaw**](https://webclaw.qhkly.com/) — The best personal operating system for the AI era. Give everyone’s AI an independent, secure computer of its own.
+
+## WebCode 产品生态
+
+三个独立产品，共同服务 AI 时代的软件研发：
+
+- [**WebCode Bina**](https://bina.qhkly.com/) — AI 时代最佳编程语言。让 AI 更容易理解、编写和修改程序，加快软件迭代。
+- [**WebCode AI Studio**](https://ai-studio.qhkly.com/) — AI 时代最佳编程 IDE。Bina 的首个 IDE（集成研发中），通过多智能体协作放大个人研发能力。
+- [**WebClaw**](https://webclaw.qhkly.com/) — AI 时代最佳个人操作系统。为每个人的 AI 提供独立、安全、可自主操作的电脑。
