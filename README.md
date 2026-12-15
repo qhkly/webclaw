@@ -2,7 +2,13 @@
   <img src="https://raw.githubusercontent.com/land007/webclaw/main/images/icon-source.png" width="120" alt="WebClaw">
 </p>
 
-# WebClaw — AI Coding Agent Sandbox for OpenClaw
+# WebClaw — The best personal operating system for the AI era
+
+WebClaw gives AI an independent, secure, complete computing environment that supports autonomous operation, application execution, environment rebuilding and system self-evolution — giving everyone’s AI a computer of its own.
+
+**WebClaw — AI 时代最佳个人操作系统**
+
+为 AI 提供独立、安全、完整的计算环境，支持自主操作、应用运行、环境重建与系统自我进化，让每个人的 AI 都拥有一台属于自己的电脑。
 
 ![GitHub Stars](https://img.shields.io/github/stars/land007/webclaw?style=social)
 ![License](https://img.shields.io/badge/license-MIT-blue)
